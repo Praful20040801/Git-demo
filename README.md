@@ -1,2 +1,2 @@
 # Git-demo
-This is just to learn about git and gothub.
+This is just to learn about git and github.
